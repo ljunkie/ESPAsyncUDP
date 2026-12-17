@@ -13,5 +13,5 @@
     "url": "https://github.com/me-no-dev/ESPAsyncUDP.git"
   },
   "frameworks": "arduino",
-  "platforms":"espressif"
+  "platforms":"espressif8266"
 }
